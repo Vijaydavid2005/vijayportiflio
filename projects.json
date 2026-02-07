@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "title": "E-Commerce Platform",
+    "description": "A full-stack e-commerce platform with product catalog, shopping cart, and payment integration. Built with modern technologies and responsive design.",
+    "icon": "🛍️",
+    "technologies": ["React", "Node.js", "MongoDB", "Stripe"],
+    "liveLink": "https://example-ecommerce.com",
+    "githubLink": "https://github.com/vijaydavid/ecommerce-platform"
+  },
+  {
+    "id": 2,
+    "title": "Task Management App",
+    "description": "A collaborative task management application with real-time updates, team collaboration features, and task prioritization.",
+    "icon": "✅",
+    "technologies": ["Vue.js", "Firebase", "Tailwind CSS"],
+    "liveLink": "https://example-tasks.com",
+    "githubLink": "https://github.com/vijaydavid/task-manager"
+  },
+  {
+    "id": 3,
+    "title": "Weather Dashboard",
+    "description": "A real-time weather application that displays current weather, forecasts, and weather alerts using third-party APIs.",
+    "icon": "🌤️",
+    "technologies": ["JavaScript", "OpenWeather API", "CSS3"],
+    "liveLink": "https://example-weather.com",
+    "githubLink": "https://github.com/vijaydavid/weather-dashboard"
+  },
+  {
+    "id": 4,
+    "title": "Social Media Analytics",
+    "description": "An analytics dashboard for tracking social media metrics, engagement rates, and follower growth across platforms.",
+    "icon": "📊",
+    "technologies": ["React", "Python", "PostgreSQL", "Chart.js"],
+    "liveLink": "https://example-analytics.com",
+    "githubLink": "https://github.com/vijaydavid/social-analytics"
+  },
+  {
+    "id": 5,
+    "title": "Content Management System",
+    "description": "A headless CMS for managing digital content with API-first architecture and flexible content modeling.",
+    "icon": "📝",
+    "technologies": ["Node.js", "Express", "PostgreSQL", "GraphQL"],
+    "githubLink": "https://github.com/vijaydavid/cms-platform"
+  },
+  {
+    "id": 6,
+    "title": "AI Chat Assistant",
+    "description": "An intelligent chat assistant powered by AI that provides customer support and answers frequently asked questions.",
+    "icon": "🤖",
+    "technologies": ["Python", "OpenAI API", "Flask", "React"],
+    "liveLink": "https://example-chatbot.com",
+    "githubLink": "https://github.com/vijaydavid/ai-chatbot"
+  }
+]
